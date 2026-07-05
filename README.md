@@ -287,7 +287,4 @@ This project is intended solely for educational and analytical purposes.
 
 # Author
 
-**Krish Dange**
-
-B.Tech Artificial Intelligence & Data Analytics
-Indian Institute of Technology Madras
+**Aditya Kumar Ahirwar**
